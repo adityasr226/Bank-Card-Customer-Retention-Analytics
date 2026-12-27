@@ -32,8 +32,8 @@ flowchart LR
 
 ## 📊 Results
 
-![Churn rate by risk band](assets/churn_by_risk.png)
-![Customers by risk band](assets/customers_by_risk.png)
+![Churn rate by risk band](churn_by_risk.png)
+![Customers by risk band](customers_by_risk.png)
 
 High-risk customers churn about five times as often as low-risk ones.
 
